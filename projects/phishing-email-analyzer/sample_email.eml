@@ -1,0 +1,27 @@
+Return-Path: <support@secure-paypal-verification.xyz>
+Delivered-To: victim@example.com
+Received: from mail.suspicious-domain.top (mail.suspicious-domain.top [203.0.113.45])
+        by mx.example.com with ESMTP id abc123
+        for <victim@example.com>; Mon, 23 Dec 2026 08:12:00 +0000
+Received-SPF: fail (mx.example.com: domain of support@secure-paypal-verification.xyz does not designate 203.0.113.45 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=secure-paypal-verification.xyz; s=default;
+ Authentication-Results: mx.example.com; spf=fail smtp.mailfrom=secure-paypal-verification.xyz; dkim=neutral header.i=@secure-paypal-verification.xyz; dmarc=fail header.from=secure-paypal-verification.xyz
+From: "PayPal Security <security@paypal-support.com>" <support@secure-paypal-verification.xyz>
+To: victim@example.com
+Subject: URGENT: Your PayPal account has been limited - Act now!
+Date: Mon, 23 Dec 2026 08:12:00 +0000
+Message-ID: <20261223081200.abc123@secure-paypal-verification.xyz>
+
+Hello,
+
+We detected unusual activity on your PayPal account. For your security, your access
+has been temporarily limited.
+
+Please verify your identity immediately by clicking the link below:
+
+https://secure-paypal-verification.xyz/login/verify?user=victim
+
+Failure to verify within 24 hours may result in permanent account suspension.
+
+Thank you,
+PayPal Security Team
