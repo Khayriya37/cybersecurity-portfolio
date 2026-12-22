@@ -45,7 +45,21 @@ I'm a cybersecurity student passionate about protecting systems and data. My int
 | [E-Commerce Vulnerable Lab](./labs/ecommerce-lab) | Full vulnerable shop: SQLi, XSS, IDOR, command injection, mock payments | Python |
 | [CTF Writeups](./writeups) | Walkthroughs of TryHackMe / Hack The Box rooms (retired) | Various |
 
-> ⚠️ **Disclaimer:** I only run security tools against systems I own or have explicit written permission to test. Unauthorized access to computer systems is illegal and unethical.
+## 🔍 Digital Forensics
+
+| # | Project | Domain | Focus |
+|---|---------|--------|-------|
+| 1 | [Disk Image Analyzer](./forensics/disk-image-analyzer) | Disk Forensics | Deleted file recovery, filesystem parsing, evidence hashing |
+| 2 | [Memory Forensics](./forensics/memory-forensics) | Memory Forensics | Process extraction, network connections, artifact carving |
+| 3 | [Network Forensics](./forensics/network-forensics) | Network Forensics | PCAP analysis, evidence carving, hash verification, timeline |
+| 4 | [Windows Event Log Forensics](./forensics/windows-event-logs) | Host Forensics | Log parsing, attack reconstruction, brute-force detection |
+| 5 | [File Carver](./forensics/file-carver) | Disk Forensics | Header/footer carving (JPG, PNG, PDF, ZIP) from raw images |
+| 6 | [Mobile Forensics (Simulated)](./forensics/mobile-forensics) | Mobile Forensics | SQLite parsing: SMS, call logs, contacts from phone backups |
+| 7 | [Chain of Custody & Evidence Tool](./forensics/chain-of-custody) | Documentation | SHA-256/MD5 hashing, custody log, forensic report template |
+
+All forensics projects use **synthetic/sample data only** and include chain-of-custody disclaimers.
+
+> ⚠️ **Disclaimer:** I only run security tools against systems I own or have explicit written permission to test. Digital forensics must only be performed on systems and data you own or have explicit written authorization to examine. Maintain chain of custody at all times. Unauthorized access to computer systems is illegal and unethical.
 
 ---
 
@@ -54,6 +68,7 @@ I'm a cybersecurity student passionate about protecting systems and data. My int
 | Certification | Issuer | Year | Status |
 |---------------|--------|------|--------|
 | CompTIA Security+ | CompTIA | 2026 | In progress |
+| Digital Forensics Certification | — | 2026 | Earned |
 | TryHackMe — Pre-Security Path | TryHackMe | 2026 | In progress |
 
 ---

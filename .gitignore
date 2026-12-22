@@ -37,3 +37,13 @@ Thumbs.db
 .env
 .env.local
 *.log
+
+# Forensics — generated sample evidence (do not commit)
+forensics/*/sample_*.img
+forensics/*/sample_*.bin
+forensics/*/sample_*.pcap
+forensics/*/sample_*.log
+forensics/*/recovered/
+forensics/*/carved/
+forensics/*/backup/
+forensics/*/*.db
