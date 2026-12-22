@@ -42,6 +42,7 @@ I'm a cybersecurity student passionate about protecting systems and data. My int
 | [Security Headers Report Card](./projects/security-headers-report) | Grades a domain's HTTP security headers (A–F) with fixes | Python |
 | [PCAP Traffic Analyst](./projects/pcap-analyst) | Zero-dependency pcap parser: protocols, top talkers, DNS, threat flags | Python |
 | [Intentional Vulnerable Lab](./labs/vulnerable-lab) | Deliberately flawed web app (XSS, SQLi, IDOR) + fixes | Python |
+| [E-Commerce Vulnerable Lab](./labs/ecommerce-lab) | Full vulnerable shop: SQLi, XSS, IDOR, command injection, mock payments | Python |
 | [CTF Writeups](./writeups) | Walkthroughs of TryHackMe / Hack The Box rooms (retired) | Various |
 
 > ⚠️ **Disclaimer:** I only run security tools against systems I own or have explicit written permission to test. Unauthorized access to computer systems is illegal and unethical.
