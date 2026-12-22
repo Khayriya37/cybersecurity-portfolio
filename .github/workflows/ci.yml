@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verify Python syntax
+        run: |
+          find . -name "*.py" -not -path "./node_modules/*" | while read f; do
+            python -m py_compile "$f" || { echo "Syntax error in $f"; exit 1; }
+          done
+          echo "All Python files compile successfully"
+
+      - name: Lint check (optional)
+        run: |
+          pip install flake8 || true
+          find . -name "*.py" -not -path "./node_modules/*" -exec flake8 --max-line-length=120 {} + || true

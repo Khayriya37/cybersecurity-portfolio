@@ -1,0 +1,6 @@
+Contact: mailto:khaiguood@gmail.com
+Canonical: https://github.com/khayriya37/cybersecurity-portfolio/blob/main/SECURITY.md
+Policy: https://github.com/khayriya37/cybersecurity-portfolio/blob/main/SECURITY.md
+Hiring: https://github.com/khayriya37/cybersecurity-portfolio
+Encryption: None
+Acknowledgment: Preferred
