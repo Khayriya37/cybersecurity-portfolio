@@ -12,7 +12,7 @@ I'm a cybersecurity student passionate about protecting systems and data. My int
 
 - 📍 Location: Open to relocation / remote
 - 📫 Email: khaiguood@gmail.com
-- 🐙 GitHub: [github.com/Hei568](https://github.com/Hei568)
+- 🐙 GitHub: [github.com/khayriya37](https://github.com/khayriya37)
 - 🔗 LinkedIn: [linkedin.com/in/khayriya-alqaood](https://linkedin.com/in/khayriya-alqaood) *(add your link)*
 
 ---
@@ -61,7 +61,7 @@ I'm a cybersecurity student passionate about protecting systems and data. My int
 ## 📫 Contact
 
 - Email: khaiguood@gmail.com
-- GitHub: github.com/Hei568
+- GitHub: github.com/khayriya37
 - LinkedIn: linkedin.com/in/khayriya-alqaood
 
 ---
